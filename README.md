@@ -1,135 +1,180 @@
-# Hi, I'm Rasool Rajabi 👋
+# Rasool Rajabi
 
-### AI Engineer | Agentic AI & LLM Applications
+### AI Engineer \| Agentic AI, LLM Applications & Python Backend Engineering
 
-I build practical AI applications using Large Language Models (LLMs), tool calling, and agent-based workflows. My projects explore how AI models can interact with external tools, retrieve information, process data, and produce useful outputs.
+Computer Science undergraduate at **Iran University of Science and
+Technology (IUST)**, focused on building agentic AI systems, hybrid
+retrieval-augmented generation (RAG), and reliable Python backend
+services.
 
-With a background in Machine Learning and Deep Learning, I'm focused on developing reliable, structured, and maintainable AI systems through hands-on projects.
+I work across the AI engineering stack---from stateful LLM workflows and
+tool integration to backend APIs, data infrastructure, evaluation,
+testing, and observability.
 
----
+-   **Focus:** Agentic AI, LLM applications, Hybrid RAG, AI-powered
+    workflow automation
+-   **Backend:** Python, FastAPI, PostgreSQL, Redis, Celery
+-   **AI orchestration:** LangGraph, LangChain, MCP
+-   **Engineering:** Docker, automated testing, CI/CD, evaluation,
+    monitoring
 
-## 🧠 About Me
+------------------------------------------------------------------------
 
-- 🤖 Building LLM-powered applications and multi-agent workflows
-- 🔗 Exploring agent orchestration with LangGraph and CrewAI
-- 🛠️ Developing tool-integrated AI applications using the Model Context Protocol (MCP)
-- 📊 Applying Machine Learning and Deep Learning to practical problems
-- 🧪 Working on structured outputs, testing, and AI application evaluation
-- 🎯 Focused on growing as an AI Engineer through practical implementation
+## Core Skills
 
----
+  -----------------------------------------------------------------------
+  Area                                Technologies & Concepts
+  ----------------------------------- -----------------------------------
+  **LLM & Agentic AI**                LangGraph, LangChain, MCP
+                                      (FastMCP), OpenAI API, Anthropic
+                                      API, Tool Calling, Hybrid RAG, RRF,
+                                      Cross-Encoder Reranking,
+                                      Human-in-the-Loop, LLM-as-a-Judge,
+                                      Offline Evaluation
 
-## 🛠️ Tech Stack
+  **Machine Learning & Deep           PyTorch, TensorFlow/Keras, XGBoost,
+  Learning**                          scikit-learn, statsmodels,
+                                      Time-Series Forecasting, Anomaly
+                                      Detection
 
-**Programming & Data**
+  **Backend & Data**                  Python, FastAPI, Pydantic,
+                                      PostgreSQL, SQLAlchemy, Alembic,
+                                      pgvector, Qdrant, Redis, Celery,
+                                      REST APIs, Server-Sent Events (SSE)
 
+  **Infrastructure & Quality**        Docker, Docker Compose, GitHub
+                                      Actions, MLflow, Prometheus,
+                                      Alertmanager, Grafana, Langfuse,
+                                      LangSmith, pytest, Ruff, Bandit,
+                                      Trivy
 
+  **Frontend**                        React, Next.js, TypeScript
+  -----------------------------------------------------------------------
 
-**LLM & Agentic AI**
+------------------------------------------------------------------------
 
+## Featured Projects
 
-**Machine Learning & Deep Learning**
+### 1. [Enterprise AI Knowledge & Workflow Platform](https://github.com/Rasool-R/enterprise-ai-platform)
 
-**Core Concepts:** Tool Calling, Multi-Agent Workflows, Structured LLM Outputs, Data Preprocessing, Feature Engineering, Model Evaluation, and Model Validation.
+A multi-tenant, bilingual (English/Persian) document question-answering
+and workflow platform.
 
----
+-   Implemented tenant isolation with PostgreSQL Row-Level Security,
+    role-based access control, and JWT authentication.
+-   Built document ingestion with selective English/Persian OCR for PDF,
+    DOCX, and XLSX files.
+-   Developed hybrid retrieval using pgvector and PostgreSQL Full-Text
+    Search, Reciprocal Rank Fusion (RRF), and cross-encoder reranking.
+-   Added citation-verified streaming responses and a bounded LangGraph
+    agent with MCP tool discovery and Human-in-the-Loop approvals.
+-   Included offline retrieval ablation evaluation and strict
+    static/type checks in CI.
 
-## 🚀 Featured Projects
+**Stack:** Python, FastAPI, LangGraph, PostgreSQL, pgvector, Redis,
+Celery, Tesseract OCR, React, TypeScript, Prometheus, Grafana, Langfuse,
+Docker.
 
-### 1. [Financial Research Assistant](https://github.com/Rasool-R/Financial-Research-Assistant)
+### 2. [AI SDLC Automation Platform](https://github.com/Rasool-R/ai-sdlc-automation)
 
-A multi-agent financial research workflow built with LangGraph for analyzing forex and precious-metal markets.
+A spec-to-PR multi-agent system that automates software development
+workflows with controlled human approval points.
 
-**Key Features**
+-   Built stateful LangGraph workflows with Celery and PostgreSQL
+    checkpointing for crash recovery.
+-   Combined AST parsing and Qdrant symbol indexing for codebase context
+    retrieval.
+-   Implemented per-workflow cost limits, GitHub App JWT authentication,
+    and Human-in-the-Loop gates for clarification, planning, and
+    pull-request approval.
+-   Developed an isolated FastAPI sandbox runner for tests and static
+    analysis using read-only, network-disabled Docker containers.
+-   Streamed execution updates to a Next.js interface through
+    Server-Sent Events (SSE).
 
-- Market data retrieval and technical indicator calculation
-- Separate market analysis and news research workflows
-- Multi-agent coordination and report generation
-- Review and revision workflow for generated reports
-- Automated tests and evaluation components
+**Stack:** Python, FastAPI, LangGraph, Celery, PostgreSQL, Qdrant,
+Redis, Docker, Next.js, TypeScript, SSE.
 
-**Technologies:** Python, LangGraph, LLM APIs, Twelve Data, Pandas, Pytest
+### 3. [OpsPilot --- Stateful AIOps & Incident Remediation](https://github.com/Rasool-R/Ops-Pilot)
 
-### 2. [CrewAI Blog Researcher](https://github.com/Rasool-R/crewai-blog-researcher)
+An incident investigation backend that correlates monitoring alerts and
+supports bounded, approval-aware root-cause analysis.
 
-A multi-agent content generation pipeline that transforms a topic into a researched and edited blog post.
+-   Correlated Prometheus and Alertmanager webhooks into unified
+    incidents.
+-   Built LangGraph investigation workflows using live metrics,
+    sanitized logs, and approved runbooks.
+-   Enforced separation of duties with fail-closed RBAC, constrained
+    state machines, row-locked approvals, and append-only PostgreSQL
+    audit triggers.
+-   Added automated tests, CI-gated evaluation scenarios, and Trivy
+    security scans.
+-   Reached approximately 94% test coverage across 136+ tests.
 
-**Key Features**
+**Stack:** Python, FastAPI, LangGraph, PostgreSQL, Prometheus,
+Alertmanager, Grafana, LangSmith, Docker Compose, Trivy, pytest.
 
-- Web research with source URLs
-- Draft generation based on collected findings
-- Content editing for clarity and readability
-- Sequential task execution across specialized agents
+### 4. [Predictive Supply Chain Platform](https://github.com/Rasool-R/predictive-supply-chain-platform)
 
-**Technologies:** Python, CrewAI, Serper, OpenAI-compatible APIs
+A demand forecasting, anomaly monitoring, and inventory decision-support
+system built using Olist e-commerce data.
 
-### 3. [MCP Financial Assistant — Smart Financial Analyst](https://github.com/Rasool-R/Smart-Financial-Analyst)
+-   Processed a dataset containing 97,905 orders and more than 1.5
+    million raw rows, with 22 pre-load validation checks.
+-   Implemented anomaly detection using Median/MAD and Isolation Forest,
+    alongside explainable REORDER, HOLD, and REDUCE_ORDER decisions.
+-   Benchmarked seven models using leakage-free four-fold walk-forward
+    validation with a 28-day forecast horizon.
+-   Developed a Keras PatchTST model with RevIN and compared its
+    forecasting performance with XGBoost.
+-   Added MLflow tracking, PSI/WAPE drift monitoring, and a FastAPI
+    dashboard with React and Plotly.
 
-An LLM-powered financial assistant that connects a language model to financial data tools through the Model Context Protocol (MCP).
+**Reported results:** 38.2% WAPE for PatchTST versus 41.4% for XGBoost;
+approximately 150 ms CPU inference for the PatchTST model.
 
-**Key Features**
+**Stack:** Python, TensorFlow/Keras, XGBoost, scikit-learn, pandas,
+MLflow, PostgreSQL, FastAPI, React, TypeScript, Plotly, Docker Compose,
+GitHub Actions.
 
-- Stock market information retrieval
-- Gold price and currency exchange-rate tools
-- MCP server and client integration
-- Tool calling with OpenAI-compatible APIs
-- Function-calling examples using OpenAI and Anthropic APIs
+### 5. [Smart Financial Analyst --- MCP Server & Client](https://github.com/Rasool-R/Smart-Financial-Analyst)
 
-**Technologies:** Python, MCP, LLM APIs, Tool Calling
+A Model Context Protocol (MCP) server and CLI client that exposes
+financial data sources through standardized tools.
 
-### 4. [Interview Chatbot](https://github.com/Rasool-R/interview-chatbot)
+-   Exposed live TSETMC stock ticker data, global gold prices, and
+    USD/Toman rates through FastMCP tools.
+-   Built a multi-turn CLI client supporting OpenAI and Anthropic tool
+    schemas over standard input/output (stdio).
 
-A Streamlit application that simulates job interviews and provides feedback on the user's responses.
+**Stack:** Python, MCP (FastMCP), OpenAI API, Anthropic API,
+pytse-client.
 
-**Key Features**
+------------------------------------------------------------------------
 
-- Role- and company-specific interview setup
-- Interactive interview conversations with streamed responses
-- Performance scoring and written feedback
-- Support for OpenAI-compatible model APIs
+## Experience
 
-**Technologies:** Python, Streamlit, LLM APIs
+**Teaching Assistant --- Basic & Advanced Programming**\
+Iran University of Science and Technology (IUST)
 
----
+-   Guided undergraduate students through programming fundamentals,
+    object-oriented programming, data structures, and debugging.
+-   Reviewed and graded assignments and exams, providing structured
+    feedback on code quality.
 
-## 🔬 Additional Project
+------------------------------------------------------------------------
 
-### [Financial Chart LLM Evaluation](https://github.com/Rasool-R/financial-chart-llm-evaluation)
+## Education
 
-An experimental benchmark for evaluating a vision-capable LLM on financial chart questions.
+**B.Sc. in Computer Science**\
+Iran University of Science and Technology (IUST)\
+Expected graduation: **2028**
 
-The project uses structured outputs to evaluate yes/no and numerical answers against labeled data, with metrics and reports for analyzing model performance.
+------------------------------------------------------------------------
 
-**Technologies:** Python, LangChain, Pydantic, Pandas, LLM Evaluation
+## Contact
 
----
-
-## 🔭 Current Focus
-
-- Building more advanced Agentic AI applications
-- Improving multi-agent orchestration and workflow design
-- Exploring practical applications of LangChain, LangGraph, and CrewAI
-- Developing reliable tool-integrated LLM systems
-- Strengthening AI application testing and evaluation practices
-
----
-
-## 📌 Engineering Principles
-
-- Write clean, readable, and maintainable code
-- Prefer modular project structures
-- Use structured data wherever practical
-- Test important application components
-- Evaluate model outputs instead of relying on assumptions
-- Document project architecture, setup, and limitations
-
----
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [Rasool Rajabi](https://www.linkedin.com/in/rasool-rajabi-1496b9383)
-- **Email:** [rasool.top.85@gmail.com](mailto\:rasool.top.85@gmail.com)
-
----
-
-⭐ I'm interested in building useful AI applications, exploring Agentic AI architectures, and collaborating on AI engineering projects.
+-   **Email:** <rasool.rajabi.ai@gmail.com>
+-   **LinkedIn:**
+    [linkedin.com/in/rasoolrajabi](https://www.linkedin.com/in/rasoolrajabi/)
+-   **GitHub:** [github.com/Rasool-R](https://github.com/Rasool-R)
